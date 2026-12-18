@@ -1,8 +1,8 @@
 {
   "domains": [
     {
-      "baseUrl": "https://axy.pssjmy.cn/api",
-      "wsUrl": "wss://axy.pssjmy.cn/im"
+      "baseUrl": "https://axy.jyadetg.cn/api",
+      "wsUrl": "wss://axy.jyadetg.cn/im"
     }
   ]
 }
